@@ -7,6 +7,7 @@
 [colors.primary]
 background = "#fffdf9"
 foreground = "#2a1a1e"
+dim_foreground = "#7a6a62"
 
 [colors.cursor]
 text = "#fffdf9"
@@ -25,6 +26,18 @@ blue = "#35588f"
 magenta = "#8c3d68"
 cyan = "#23696b"
 white = "#524240"
+
+# Dimmed text stays readable: white and the default text fade to muted, hues keep their colour.
+# Alacritty draws dimmed bright black as black, which is a background here: do not dim bright black.
+[colors.dim]
+black = "#fbefd2"
+red = "#b3362b"
+green = "#5b7212"
+yellow = "#8f5c0a"
+blue = "#35588f"
+magenta = "#8c3d68"
+cyan = "#23696b"
+white = "#7a6a62"
 
 [colors.bright]
 black = "#7a6a62"

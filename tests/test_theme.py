@@ -37,6 +37,22 @@ class Theme(unittest.TestCase):
                 with self.subTest(mode=mode, text=text, surface=surface):
                     self.assertGreaterEqual(contrast(p[text], p[surface]), 4.5)
 
+    def test_dimmed_text_is_readable(self):
+        """Herdr and others dim secondary text. Alacritty takes it from [colors.dim]."""
+        for mode, p in VARIANTS.items():
+            colors = tomllib.loads((ROOT / f"alacritty/biff-{mode}.toml").read_text())["colors"]
+            dimmed = {**colors["dim"], "foreground": colors["primary"]["dim_foreground"]}
+            del dimmed["black"]  # a background, see the template
+            for name, color in dimmed.items():
+                for surface in ("bg", "panel", "select"):
+                    with self.subTest(mode=mode, dimmed=name, surface=surface):
+                        self.assertGreaterEqual(contrast(color, p[surface]), 4.5)
+
+    def test_herdr_never_uses_bright_black(self):
+        """Alacritty draws dimmed bright black as black, the colour of the selected row."""
+        custom = tomllib.loads((ROOT / "herdr/terminal.toml").read_text())["theme"]["custom"]
+        self.assertNotIn("darkgray", custom.values())
+
     def test_files_match_templates(self):
         for path, text in build.outputs().items():
             with self.subTest(path=str(path)):

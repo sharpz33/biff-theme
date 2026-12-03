@@ -7,6 +7,7 @@
 [colors.primary]
 background = "{{bg}}"
 foreground = "{{fg}}"
+dim_foreground = "{{muted}}"
 
 [colors.cursor]
 text = "{{bg}}"
@@ -25,6 +26,18 @@ blue = "{{blue}}"
 magenta = "{{magenta}}"
 cyan = "{{cyan}}"
 white = "{{soft}}"
+
+# Dimmed text stays readable: white and the default text fade to muted, hues keep their colour.
+# Alacritty draws dimmed bright black as black, which is a background here: do not dim bright black.
+[colors.dim]
+black = "{{select}}"
+red = "{{red}}"
+green = "{{green}}"
+yellow = "{{yellow}}"
+blue = "{{blue}}"
+magenta = "{{magenta}}"
+cyan = "{{cyan}}"
+white = "{{muted}}"
 
 [colors.bright]
 black = "{{muted}}"

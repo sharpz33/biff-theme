@@ -8,6 +8,8 @@
 name = "terminal"
 auto_switch = false
 
+# No "darkgray" here: Herdr dims secondary text, and Alacritty draws dimmed bright black as black,
+# so agent and tab names would vanish into the background.
 [theme.custom]
 accent = "yellow"
 panel_bg = "reset"
@@ -15,12 +17,12 @@ sidebar_bg = "reset"
 active_row_bg = "black"
 selection_bg = "black"
 surface0 = "black"
-surface1 = "darkgray"
+surface1 = "black"
 surface_dim = "black"
-overlay0 = "darkgray"
+overlay0 = "gray"
 overlay1 = "gray"
 text = "reset"
-subtext0 = "darkgray"
+subtext0 = "gray"
 mauve = "magenta"
 green = "green"
 yellow = "yellow"
