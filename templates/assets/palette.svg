@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 236" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12">
+<rect x="0" y="0" width="1120" height="118" fill="{{light.bg}}"/>
+<rect x="24.0" y="18" width="69.1" height="50" rx="6" fill="{{light.bg}}" stroke="{{light.line}}"/>
+<text x="58.6" y="86" text-anchor="middle" fill="{{light.fg}}">bg</text>
+<text x="58.6" y="102" text-anchor="middle" fill="{{light.muted}}" font-size="11">{{light.bg}}</text>
+<rect x="101.1" y="18" width="69.1" height="50" rx="6" fill="{{light.panel}}" stroke="{{light.line}}"/>
+<text x="135.7" y="86" text-anchor="middle" fill="{{light.fg}}">panel</text>
+<text x="135.7" y="102" text-anchor="middle" fill="{{light.muted}}" font-size="11">{{light.panel}}</text>
+<rect x="178.3" y="18" width="69.1" height="50" rx="6" fill="{{light.select}}" stroke="{{light.line}}"/>
+<text x="212.9" y="86" text-anchor="middle" fill="{{light.fg}}">select</text>
+<text x="212.9" y="102" text-anchor="middle" fill="{{light.muted}}" font-size="11">{{light.select}}</text>
+<rect x="255.4" y="18" width="69.1" height="50" rx="6" fill="{{light.line}}" stroke="{{light.line}}"/>
+<text x="290.0" y="86" text-anchor="middle" fill="{{light.fg}}">line</text>
+<text x="290.0" y="102" text-anchor="middle" fill="{{light.muted}}" font-size="11">{{light.line}}</text>
+<rect x="332.6" y="18" width="69.1" height="50" rx="6" fill="{{light.muted}}" stroke="{{light.line}}"/>
+<text x="367.1" y="86" text-anchor="middle" fill="{{light.fg}}">muted</text>
+<text x="367.1" y="102" text-anchor="middle" fill="{{light.muted}}" font-size="11">{{light.muted}}</text>
+<rect x="409.7" y="18" width="69.1" height="50" rx="6" fill="{{light.fg}}" stroke="{{light.line}}"/>
+<text x="444.3" y="86" text-anchor="middle" fill="{{light.fg}}">fg</text>
+<text x="444.3" y="102" text-anchor="middle" fill="{{light.muted}}" font-size="11">{{light.fg}}</text>
+<rect x="486.9" y="18" width="69.1" height="50" rx="6" fill="{{light.accent}}" stroke="{{light.line}}"/>
+<text x="521.4" y="86" text-anchor="middle" fill="{{light.fg}}">accent</text>
+<text x="521.4" y="102" text-anchor="middle" fill="{{light.muted}}" font-size="11">{{light.accent}}</text>
+<rect x="564.0" y="18" width="69.1" height="50" rx="6" fill="{{light.gold}}" stroke="{{light.line}}"/>
+<text x="598.6" y="86" text-anchor="middle" fill="{{light.fg}}">gold</text>
+<text x="598.6" y="102" text-anchor="middle" fill="{{light.muted}}" font-size="11">{{light.gold}}</text>
+<rect x="641.1" y="18" width="69.1" height="50" rx="6" fill="{{light.red}}" stroke="{{light.line}}"/>
+<text x="675.7" y="86" text-anchor="middle" fill="{{light.fg}}">red</text>
+<text x="675.7" y="102" text-anchor="middle" fill="{{light.muted}}" font-size="11">{{light.red}}</text>
+<rect x="718.3" y="18" width="69.1" height="50" rx="6" fill="{{light.green}}" stroke="{{light.line}}"/>
+<text x="752.9" y="86" text-anchor="middle" fill="{{light.fg}}">green</text>
+<text x="752.9" y="102" text-anchor="middle" fill="{{light.muted}}" font-size="11">{{light.green}}</text>
+<rect x="795.4" y="18" width="69.1" height="50" rx="6" fill="{{light.yellow}}" stroke="{{light.line}}"/>
+<text x="830.0" y="86" text-anchor="middle" fill="{{light.fg}}">yellow</text>
+<text x="830.0" y="102" text-anchor="middle" fill="{{light.muted}}" font-size="11">{{light.yellow}}</text>
+<rect x="872.6" y="18" width="69.1" height="50" rx="6" fill="{{light.blue}}" stroke="{{light.line}}"/>
+<text x="907.1" y="86" text-anchor="middle" fill="{{light.fg}}">blue</text>
+<text x="907.1" y="102" text-anchor="middle" fill="{{light.muted}}" font-size="11">{{light.blue}}</text>
+<rect x="949.7" y="18" width="69.1" height="50" rx="6" fill="{{light.magenta}}" stroke="{{light.line}}"/>
+<text x="984.3" y="86" text-anchor="middle" fill="{{light.fg}}">magenta</text>
+<text x="984.3" y="102" text-anchor="middle" fill="{{light.muted}}" font-size="11">{{light.magenta}}</text>
+<rect x="1026.9" y="18" width="69.1" height="50" rx="6" fill="{{light.cyan}}" stroke="{{light.line}}"/>
+<text x="1061.4" y="86" text-anchor="middle" fill="{{light.fg}}">cyan</text>
+<text x="1061.4" y="102" text-anchor="middle" fill="{{light.muted}}" font-size="11">{{light.cyan}}</text>
+<rect x="0" y="118" width="1120" height="118" fill="{{dark.bg}}"/>
+<rect x="24.0" y="136" width="69.1" height="50" rx="6" fill="{{dark.bg}}" stroke="{{dark.line}}"/>
+<text x="58.6" y="204" text-anchor="middle" fill="{{dark.fg}}">bg</text>
+<text x="58.6" y="220" text-anchor="middle" fill="{{dark.muted}}" font-size="11">{{dark.bg}}</text>
+<rect x="101.1" y="136" width="69.1" height="50" rx="6" fill="{{dark.panel}}" stroke="{{dark.line}}"/>
+<text x="135.7" y="204" text-anchor="middle" fill="{{dark.fg}}">panel</text>
+<text x="135.7" y="220" text-anchor="middle" fill="{{dark.muted}}" font-size="11">{{dark.panel}}</text>
+<rect x="178.3" y="136" width="69.1" height="50" rx="6" fill="{{dark.select}}" stroke="{{dark.line}}"/>
+<text x="212.9" y="204" text-anchor="middle" fill="{{dark.fg}}">select</text>
+<text x="212.9" y="220" text-anchor="middle" fill="{{dark.muted}}" font-size="11">{{dark.select}}</text>
+<rect x="255.4" y="136" width="69.1" height="50" rx="6" fill="{{dark.line}}" stroke="{{dark.line}}"/>
+<text x="290.0" y="204" text-anchor="middle" fill="{{dark.fg}}">line</text>
+<text x="290.0" y="220" text-anchor="middle" fill="{{dark.muted}}" font-size="11">{{dark.line}}</text>
+<rect x="332.6" y="136" width="69.1" height="50" rx="6" fill="{{dark.muted}}" stroke="{{dark.line}}"/>
+<text x="367.1" y="204" text-anchor="middle" fill="{{dark.fg}}">muted</text>
+<text x="367.1" y="220" text-anchor="middle" fill="{{dark.muted}}" font-size="11">{{dark.muted}}</text>
+<rect x="409.7" y="136" width="69.1" height="50" rx="6" fill="{{dark.fg}}" stroke="{{dark.line}}"/>
+<text x="444.3" y="204" text-anchor="middle" fill="{{dark.fg}}">fg</text>
+<text x="444.3" y="220" text-anchor="middle" fill="{{dark.muted}}" font-size="11">{{dark.fg}}</text>
+<rect x="486.9" y="136" width="69.1" height="50" rx="6" fill="{{dark.accent}}" stroke="{{dark.line}}"/>
+<text x="521.4" y="204" text-anchor="middle" fill="{{dark.fg}}">accent</text>
+<text x="521.4" y="220" text-anchor="middle" fill="{{dark.muted}}" font-size="11">{{dark.accent}}</text>
+<rect x="564.0" y="136" width="69.1" height="50" rx="6" fill="{{dark.gold}}" stroke="{{dark.line}}"/>
+<text x="598.6" y="204" text-anchor="middle" fill="{{dark.fg}}">gold</text>
+<text x="598.6" y="220" text-anchor="middle" fill="{{dark.muted}}" font-size="11">{{dark.gold}}</text>
+<rect x="641.1" y="136" width="69.1" height="50" rx="6" fill="{{dark.red}}" stroke="{{dark.line}}"/>
+<text x="675.7" y="204" text-anchor="middle" fill="{{dark.fg}}">red</text>
+<text x="675.7" y="220" text-anchor="middle" fill="{{dark.muted}}" font-size="11">{{dark.red}}</text>
+<rect x="718.3" y="136" width="69.1" height="50" rx="6" fill="{{dark.green}}" stroke="{{dark.line}}"/>
+<text x="752.9" y="204" text-anchor="middle" fill="{{dark.fg}}">green</text>
+<text x="752.9" y="220" text-anchor="middle" fill="{{dark.muted}}" font-size="11">{{dark.green}}</text>
+<rect x="795.4" y="136" width="69.1" height="50" rx="6" fill="{{dark.yellow}}" stroke="{{dark.line}}"/>
+<text x="830.0" y="204" text-anchor="middle" fill="{{dark.fg}}">yellow</text>
+<text x="830.0" y="220" text-anchor="middle" fill="{{dark.muted}}" font-size="11">{{dark.yellow}}</text>
+<rect x="872.6" y="136" width="69.1" height="50" rx="6" fill="{{dark.blue}}" stroke="{{dark.line}}"/>
+<text x="907.1" y="204" text-anchor="middle" fill="{{dark.fg}}">blue</text>
+<text x="907.1" y="220" text-anchor="middle" fill="{{dark.muted}}" font-size="11">{{dark.blue}}</text>
+<rect x="949.7" y="136" width="69.1" height="50" rx="6" fill="{{dark.magenta}}" stroke="{{dark.line}}"/>
+<text x="984.3" y="204" text-anchor="middle" fill="{{dark.fg}}">magenta</text>
+<text x="984.3" y="220" text-anchor="middle" fill="{{dark.muted}}" font-size="11">{{dark.magenta}}</text>
+<rect x="1026.9" y="136" width="69.1" height="50" rx="6" fill="{{dark.cyan}}" stroke="{{dark.line}}"/>
+<text x="1061.4" y="204" text-anchor="middle" fill="{{dark.fg}}">cyan</text>
+<text x="1061.4" y="220" text-anchor="middle" fill="{{dark.muted}}" font-size="11">{{dark.cyan}}</text>
+</svg>

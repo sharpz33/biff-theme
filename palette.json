@@ -1,0 +1,53 @@
+{
+  "name": "Biff",
+  "variants": {
+    "light": {
+      "bg": "#fffdf9",
+      "panel": "#f8f1e4",
+      "select": "#fbefd2",
+      "line": "#e2d3b8",
+      "highlight": "#f9deab",
+      "muted": "#7a6a62",
+      "soft": "#524240",
+      "fg": "#2a1a1e",
+      "accent": "#9a5a1f",
+      "gold": "#f2b84b",
+      "red": "#b3362b",
+      "green": "#5b7212",
+      "yellow": "#8f5c0a",
+      "blue": "#35588f",
+      "magenta": "#8c3d68",
+      "cyan": "#23696b",
+      "red_bg": "#f7e9e4",
+      "green_bg": "#efefe2",
+      "blue_bg": "#ebedee",
+      "magenta_bg": "#f4eaea",
+      "red_word": "#eccbc6",
+      "green_word": "#d6dabf"
+    },
+    "dark": {
+      "bg": "#1b1716",
+      "panel": "#2a2421",
+      "select": "#33291c",
+      "line": "#4a3d30",
+      "highlight": "#5c4726",
+      "muted": "#a49688",
+      "soft": "#cabeb1",
+      "fg": "#efe6da",
+      "accent": "#f2b84b",
+      "gold": "#f2b84b",
+      "red": "#ec8570",
+      "green": "#c8dc4a",
+      "yellow": "#f2b84b",
+      "blue": "#93b4e0",
+      "magenta": "#dc9aba",
+      "cyan": "#86c5bb",
+      "red_bg": "#342421",
+      "green_bg": "#302f1c",
+      "blue_bg": "#292a2e",
+      "magenta_bg": "#32272a",
+      "red_word": "#5a3831",
+      "green_word": "#4f5226"
+    }
+  }
+}

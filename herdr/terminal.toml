@@ -1,0 +1,30 @@
+# Biff for Herdr, colours taken from the terminal palette: https://github.com/sharpz33/biff-theme
+#
+# Paste into ~/.config/herdr/config.toml, then run `herdr server reload-config`.
+# Needs a Biff terminal theme (alacritty/). Herdr then follows every light/dark switch
+# of the terminal at once, with no reload and no second config.
+
+[theme]
+name = "terminal"
+auto_switch = false
+
+[theme.custom]
+accent = "yellow"
+panel_bg = "reset"
+sidebar_bg = "reset"
+active_row_bg = "black"
+selection_bg = "black"
+surface0 = "black"
+surface1 = "darkgray"
+surface_dim = "black"
+overlay0 = "darkgray"
+overlay1 = "gray"
+text = "reset"
+subtext0 = "darkgray"
+mauve = "magenta"
+green = "green"
+yellow = "yellow"
+red = "red"
+blue = "blue"
+teal = "cyan"
+peach = "yellow"

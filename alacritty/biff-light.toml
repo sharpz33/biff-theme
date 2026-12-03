@@ -1,0 +1,37 @@
+# Biff Light for Alacritty: https://github.com/sharpz33/biff-theme
+# Generated from palette.json, edit templates/ instead.
+#
+# black and white swap roles in the light variant, as in Gruvbox Light and Rosé Pine Dawn:
+# "black" is always a quiet background, "white" is always readable text.
+
+[colors.primary]
+background = "#fffdf9"
+foreground = "#2a1a1e"
+
+[colors.cursor]
+text = "#fffdf9"
+cursor = "#9a5a1f"
+
+[colors.selection]
+text = "#2a1a1e"
+background = "#f9deab"
+
+[colors.normal]
+black = "#fbefd2"
+red = "#b3362b"
+green = "#5b7212"
+yellow = "#8f5c0a"
+blue = "#35588f"
+magenta = "#8c3d68"
+cyan = "#23696b"
+white = "#524240"
+
+[colors.bright]
+black = "#7a6a62"
+red = "#b3362b"
+green = "#5b7212"
+yellow = "#8f5c0a"
+blue = "#35588f"
+magenta = "#8c3d68"
+cyan = "#23696b"
+white = "#2a1a1e"

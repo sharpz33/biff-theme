@@ -1,0 +1,54 @@
+# Biff for Herdr, true colour: https://github.com/sharpz33/biff-theme
+# Generated from palette.json, edit templates/ instead.
+#
+# Paste into ~/.config/herdr/config.toml, then run `herdr server reload-config`.
+# Herdr switches by itself in terminals that report light/dark changes (Ghostty, Kitty).
+# Alacritty does not report them: use terminal.toml there.
+
+[theme]
+name = "catppuccin"
+auto_switch = true
+dark_name = "catppuccin"
+light_name = "catppuccin-latte"
+
+[theme.custom.light]
+accent = "#9a5a1f"
+panel_bg = "#fffdf9"
+sidebar_bg = "#f8f1e4"
+active_row_bg = "#fbefd2"
+selection_bg = "#fbefd2"
+surface0 = "#f8f1e4"
+surface1 = "#e2d3b8"
+surface_dim = "#e2d3b8"
+overlay0 = "#7a6a62"
+overlay1 = "#524240"
+text = "#2a1a1e"
+subtext0 = "#7a6a62"
+mauve = "#8c3d68"
+green = "#5b7212"
+yellow = "#8f5c0a"
+red = "#b3362b"
+blue = "#35588f"
+teal = "#23696b"
+peach = "#8f5c0a"
+
+[theme.custom.dark]
+accent = "#f2b84b"
+panel_bg = "#1b1716"
+sidebar_bg = "#2a2421"
+active_row_bg = "#33291c"
+selection_bg = "#33291c"
+surface0 = "#2a2421"
+surface1 = "#4a3d30"
+surface_dim = "#4a3d30"
+overlay0 = "#a49688"
+overlay1 = "#cabeb1"
+text = "#efe6da"
+subtext0 = "#a49688"
+mauve = "#dc9aba"
+green = "#c8dc4a"
+yellow = "#f2b84b"
+red = "#ec8570"
+blue = "#93b4e0"
+teal = "#86c5bb"
+peach = "#f2b84b"
