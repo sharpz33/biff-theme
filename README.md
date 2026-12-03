@@ -124,12 +124,12 @@ omarchy theme set biff-dark
 
 ### Wallpapers
 
-| Home | Work |
-|---|---|
-| ![Biff trots home with a ball](wallpapers/home-light.jpg) | ![Biff at a desk with a terminal](wallpapers/work-light.jpg) |
-| ![Biff sleeps on a porch at night](wallpapers/home-dark.jpg) | ![Biff on night duty](wallpapers/work-dark.jpg) |
+| Home | Den | Work |
+|---|---|---|
+| ![Biff trots home with a ball](wallpapers/home-light.jpg) | ![Biff in a sunny study full of books](wallpapers/den-light.jpg) | ![Biff at a desk with a terminal](wallpapers/work-light.jpg) |
+| ![Biff sleeps on a porch at night](wallpapers/home-dark.jpg) | ![Biff sleeps under a desk lamp](wallpapers/den-dark.jpg) | ![Biff on night duty](wallpapers/work-dark.jpg) |
 
-`macos-home.heic` and `macos-work.heic` hold both variants and follow the macOS appearance. `iphone-15-pro-max-*.png` are 1290 × 2796.
+`macos-*.heic` hold both variants and follow the macOS appearance. `iphone-15-pro-max-*.png` are 1290 × 2796: a plain scene and a street.
 
 ## Add an app
 
