@@ -29,6 +29,15 @@ Its colours come from a golden retriever.</p>
 | [Pi](#pi) | `pi/` |
 | [Claude Code](#claude-code) | `claude-code/` |
 | [Textual](#textual) | `textual/` |
+| [Kitty](#kitty) | `kitty/` |
+| [Neovim](#neovim) | `neovim/` |
+| [Zed](#zed) | `zed/` |
+| [Obsidian](#obsidian) | `obsidian/` |
+| [Zen Browser](#zen-browser) | `zen/` |
+| [btop](#btop) | `btop/` |
+| [yazi](#yazi) | `yazi/` |
+| [Omarchy](#omarchy) | `omarchy/` |
+| [Wallpapers](#wallpapers) | `wallpapers/` |
 
 Programs that use the 16 terminal colours (git, bat with `--theme=ansi`, most TUIs) need nothing: they follow the terminal.
 
@@ -62,9 +71,65 @@ Copy `pi/*.json` to `~/.pi/agent/themes/` and set the theme in `~/.pi/agent/sett
 
 Copy `claude-code/*.json` to `~/.claude/themes/`, restart Claude Code once if the folder is new, then pick Biff in `/theme`.
 
+Inline code stays in Claude Code's own blue: custom themes cannot change it yet ([issue 73837](https://github.com/anthropics/claude-code/issues/73837)).
+
 ### Textual
 
 Copy `textual/biff.py` next to your app. The docstring shows the five lines that register both variants and map Rich colour names such as `"bold yellow"` to Biff.
+
+### Kitty
+
+Copy `kitty/biff-light.conf` to `~/.config/kitty/light-theme.auto.conf` and `kitty/biff-dark.conf` to `~/.config/kitty/dark-theme.auto.conf`, then restart kitty. It follows the system appearance.
+
+### Neovim
+
+Copy `neovim/colors/biff.lua` to `~/.config/nvim/colors/` and run `:colorscheme biff`. It follows `'background'`.
+
+### Zed
+
+Copy `zed/biff.json` to `~/.config/zed/themes/` and pick Biff Light and Biff Dark in the theme selector.
+
+### Obsidian
+
+Copy `obsidian/biff.css` to `.obsidian/snippets/` in your vault and turn it on in Settings → Appearance → CSS snippets. It covers light and dark, and works with the default theme and with Minimal.
+
+### Zen Browser
+
+Copy `zen/userChrome.css` to the `chrome/` folder of your profile (`about:support` → Profile Folder), set `toolkit.legacyUserProfileCustomizations.stylesheets` to `true` in `about:config` and restart Zen.
+
+### btop
+
+Copy `btop/*.theme` to `~/.config/btop/themes/` and pick one in the options menu.
+
+### yazi
+
+Copy `yazi/biff-light.toml` to `~/.config/yazi/flavors/biff-light.yazi/flavor.toml`, do the same for dark, and add to `theme.toml`:
+
+```toml
+[flavor]
+light = "biff-light"
+dark = "biff-dark"
+```
+
+### Omarchy
+
+Made for Omarchy 4.5, which builds the themes of its apps from one colour file:
+
+```sh
+git clone https://github.com/sharpz33/biff-theme ~/.local/share/biff-theme
+mkdir -p ~/.config/omarchy/themes
+ln -s ~/.local/share/biff-theme/omarchy/biff-{light,dark} ~/.config/omarchy/themes/
+omarchy theme set biff-dark
+```
+
+### Wallpapers
+
+| Home | Work |
+|---|---|
+| ![Biff trots home with a ball](wallpapers/home-light.jpg) | ![Biff at a desk with a terminal](wallpapers/work-light.jpg) |
+| ![Biff sleeps on a porch at night](wallpapers/home-dark.jpg) | ![Biff on night duty](wallpapers/work-dark.jpg) |
+
+`macos-home.heic` and `macos-work.heic` hold both variants and follow the macOS appearance. `iphone-15-pro-max-*.png` are 1290 × 2796.
 
 ## Add an app
 
@@ -82,4 +147,4 @@ This theme started in a mail client named after the same dog.
 
 ## License
 
-[MIT](LICENSE) for the colours and the code. The mascot picture is not covered by it: please do not use it as your own logo.
+[MIT](LICENSE) for the colours and the code. The mascot and the wallpapers are not covered by it: use them on your own devices, but please not as your logo or for sale. They were drawn with an image model.

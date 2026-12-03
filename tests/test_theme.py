@@ -61,7 +61,8 @@ class Theme(unittest.TestCase):
     def test_files_parse(self):
         for path, text in build.outputs().items():
             with self.subTest(path=str(path)):
-                PARSERS[path.suffix](text)
+                PARSERS.get(path.suffix, str)(text)
+                self.assertNotIn("{{", text)
 
 
 if __name__ == "__main__":

@@ -18,6 +18,8 @@ ROOT = Path(__file__).resolve().parent
 def render(text, colors):
     def value(match):
         key = match.group(1)
+        if key.endswith(".rgb") and key[:-4] in colors:  # "1, 2, 3" for CSS
+            return ", ".join(str(part) for part in bytes.fromhex(colors[key[:-4]][1:]))
         if key not in colors:
             raise SystemExit(f"unknown palette key: {key}")
         return colors[key]
@@ -50,7 +52,7 @@ def main():
             continue
         stale.append(str(path))
         if not check:
-            target.parent.mkdir(exist_ok=True)
+            target.parent.mkdir(parents=True, exist_ok=True)
             target.write_text(text)
     if check and stale:
         raise SystemExit("run build.py, out of date: " + ", ".join(stale))

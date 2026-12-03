@@ -1,0 +1,33 @@
+# Biff for Omarchy: https://github.com/sharpz33/biff-theme
+# Generated from palette.json, edit templates/ instead.
+mode = "light"
+
+accent = "#9a5a1f"
+selection = "#f9deab"
+muted = "#7a6a62"
+
+background = "#fffdf9"
+dark_background = "#f8f1e4"
+darker_background = "#e2d3b8"
+lighter_background = "#fbefd2"
+
+foreground = "#2a1a1e"
+dark_foreground = "#7a6a62"
+light_foreground = "#524240"
+bright_foreground = "#2a1a1e"
+
+red = "#b3362b"
+yellow = "#8f5c0a"
+orange = "#9a5a1f"
+green = "#5b7212"
+cyan = "#23696b"
+blue = "#35588f"
+magenta = "#8c3d68"
+brown = "#9a5a1f"
+
+bright_red = "#b3362b"
+bright_yellow = "#8f5c0a"
+bright_green = "#5b7212"
+bright_cyan = "#23696b"
+bright_blue = "#35588f"
+bright_magenta = "#8c3d68"

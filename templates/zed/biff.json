@@ -1,0 +1,823 @@
+{
+  "$schema": "https://zed.dev/schema/themes/v0.2.0.json",
+  "name": "Biff",
+  "author": "sharpz33",
+  "themes": [
+    {
+      "name": "Biff Light",
+      "appearance": "light",
+      "style": {
+        "border": "{{light.line}}",
+        "border.variant": "{{light.line}}",
+        "border.focused": "{{light.accent}}",
+        "border.selected": "{{light.accent}}",
+        "border.transparent": "#00000000",
+        "border.disabled": "{{light.line}}",
+        "elevated_surface.background": "{{light.bg}}",
+        "surface.background": "{{light.panel}}",
+        "background": "{{light.panel}}",
+        "element.background": "{{light.panel}}",
+        "element.hover": "{{light.select}}",
+        "element.active": "{{light.highlight}}",
+        "element.selected": "{{light.select}}",
+        "element.disabled": "{{light.panel}}",
+        "drop_target.background": "{{light.gold}}40",
+        "ghost_element.background": "#00000000",
+        "ghost_element.hover": "{{light.select}}",
+        "ghost_element.active": "{{light.highlight}}",
+        "ghost_element.selected": "{{light.select}}",
+        "ghost_element.disabled": "#00000000",
+        "text": "{{light.fg}}",
+        "text.muted": "{{light.soft}}",
+        "text.placeholder": "{{light.muted}}",
+        "text.disabled": "{{light.muted}}",
+        "text.accent": "{{light.accent}}",
+        "icon": "{{light.fg}}",
+        "icon.muted": "{{light.soft}}",
+        "icon.disabled": "{{light.muted}}",
+        "icon.placeholder": "{{light.muted}}",
+        "icon.accent": "{{light.accent}}",
+        "status_bar.background": "{{light.panel}}",
+        "title_bar.background": "{{light.panel}}",
+        "title_bar.inactive_background": "{{light.panel}}",
+        "toolbar.background": "{{light.bg}}",
+        "tab_bar.background": "{{light.panel}}",
+        "tab.inactive_background": "{{light.panel}}",
+        "tab.active_background": "{{light.bg}}",
+        "search.match_background": "{{light.highlight}}",
+        "search.active_match_background": "{{light.gold}}80",
+        "panel.background": "{{light.panel}}",
+        "panel.focused_border": null,
+        "pane.focused_border": null,
+        "scrollbar.thumb.background": "{{light.line}}",
+        "scrollbar.thumb.hover_background": "{{light.muted}}",
+        "scrollbar.thumb.border": "{{light.line}}",
+        "scrollbar.track.background": "#00000000",
+        "scrollbar.track.border": "{{light.bg}}",
+        "editor.foreground": "{{light.fg}}",
+        "editor.background": "{{light.bg}}",
+        "editor.gutter.background": "{{light.bg}}",
+        "editor.subheader.background": "{{light.panel}}",
+        "editor.active_line.background": "{{light.panel}}",
+        "editor.highlighted_line.background": "{{light.select}}",
+        "editor.line_number": "{{light.muted}}",
+        "editor.active_line_number": "{{light.accent}}",
+        "editor.hover_line_number": "{{light.fg}}",
+        "editor.invisible": "{{light.line}}",
+        "editor.wrap_guide": "{{light.line}}",
+        "editor.active_wrap_guide": "{{light.line}}",
+        "editor.document_highlight.read_background": "{{light.select}}",
+        "editor.document_highlight.write_background": "{{light.highlight}}",
+        "terminal.background": "{{light.bg}}",
+        "terminal.foreground": "{{light.fg}}",
+        "terminal.bright_foreground": "{{light.fg}}",
+        "terminal.dim_foreground": "{{light.muted}}",
+        "terminal.ansi.black": "{{light.select}}",
+        "terminal.ansi.bright_black": "{{light.muted}}",
+        "terminal.ansi.dim_black": "{{light.select}}",
+        "terminal.ansi.red": "{{light.red}}",
+        "terminal.ansi.bright_red": "{{light.red}}",
+        "terminal.ansi.dim_red": "{{light.red}}",
+        "terminal.ansi.green": "{{light.green}}",
+        "terminal.ansi.bright_green": "{{light.green}}",
+        "terminal.ansi.dim_green": "{{light.green}}",
+        "terminal.ansi.yellow": "{{light.yellow}}",
+        "terminal.ansi.bright_yellow": "{{light.yellow}}",
+        "terminal.ansi.dim_yellow": "{{light.yellow}}",
+        "terminal.ansi.blue": "{{light.blue}}",
+        "terminal.ansi.bright_blue": "{{light.blue}}",
+        "terminal.ansi.dim_blue": "{{light.blue}}",
+        "terminal.ansi.magenta": "{{light.magenta}}",
+        "terminal.ansi.bright_magenta": "{{light.magenta}}",
+        "terminal.ansi.dim_magenta": "{{light.magenta}}",
+        "terminal.ansi.cyan": "{{light.cyan}}",
+        "terminal.ansi.bright_cyan": "{{light.cyan}}",
+        "terminal.ansi.dim_cyan": "{{light.cyan}}",
+        "terminal.ansi.white": "{{light.soft}}",
+        "terminal.ansi.bright_white": "{{light.fg}}",
+        "terminal.ansi.dim_white": "{{light.muted}}",
+        "link_text.hover": "{{light.blue}}",
+        "version_control.added": "{{light.green}}",
+        "version_control.modified": "{{light.yellow}}",
+        "version_control.word_added": "{{light.green_word}}",
+        "version_control.word_deleted": "{{light.red_word}}",
+        "version_control.deleted": "{{light.red}}",
+        "conflict": "{{light.magenta}}",
+        "conflict.background": "{{light.magenta_bg}}",
+        "conflict.border": "{{light.line}}",
+        "created": "{{light.green}}",
+        "created.background": "{{light.green_bg}}",
+        "created.border": "{{light.line}}",
+        "deleted": "{{light.red}}",
+        "deleted.background": "{{light.red_bg}}",
+        "deleted.border": "{{light.line}}",
+        "error": "{{light.red}}",
+        "error.background": "{{light.red_bg}}",
+        "error.border": "{{light.line}}",
+        "hidden": "{{light.muted}}",
+        "hidden.background": "{{light.panel}}",
+        "hidden.border": "{{light.line}}",
+        "hint": "{{light.muted}}",
+        "hint.background": "{{light.panel}}",
+        "hint.border": "{{light.line}}",
+        "ignored": "{{light.muted}}",
+        "ignored.background": "{{light.panel}}",
+        "ignored.border": "{{light.line}}",
+        "info": "{{light.blue}}",
+        "info.background": "{{light.blue_bg}}",
+        "info.border": "{{light.line}}",
+        "modified": "{{light.yellow}}",
+        "modified.background": "{{light.select}}",
+        "modified.border": "{{light.line}}",
+        "predictive": "{{light.muted}}",
+        "predictive.background": "{{light.panel}}",
+        "predictive.border": "{{light.line}}",
+        "renamed": "{{light.blue}}",
+        "renamed.background": "{{light.blue_bg}}",
+        "renamed.border": "{{light.line}}",
+        "success": "{{light.green}}",
+        "success.background": "{{light.green_bg}}",
+        "success.border": "{{light.line}}",
+        "unreachable": "{{light.muted}}",
+        "unreachable.background": "{{light.panel}}",
+        "unreachable.border": "{{light.line}}",
+        "warning": "{{light.yellow}}",
+        "warning.background": "{{light.select}}",
+        "warning.border": "{{light.line}}",
+        "syntax": {
+          "attribute": {
+            "color": "{{light.cyan}}",
+            "font_style": null,
+            "font_weight": null
+          },
+          "boolean": {
+            "color": "{{light.red}}",
+            "font_style": null,
+            "font_weight": null
+          },
+          "comment": {
+            "color": "{{light.muted}}",
+            "font_style": "italic",
+            "font_weight": null
+          },
+          "comment.doc": {
+            "color": "{{light.muted}}",
+            "font_style": "italic",
+            "font_weight": null
+          },
+          "constant": {
+            "color": "{{light.red}}",
+            "font_style": null,
+            "font_weight": null
+          },
+          "constructor": {
+            "color": "{{light.blue}}",
+            "font_style": null,
+            "font_weight": null
+          },
+          "embedded": {
+            "color": "{{light.fg}}",
+            "font_style": null,
+            "font_weight": null
+          },
+          "emphasis": {
+            "color": "{{light.fg}}",
+            "font_style": "italic",
+            "font_weight": null
+          },
+          "emphasis.strong": {
+            "color": "{{light.fg}}",
+            "font_style": null,
+            "font_weight": 700
+          },
+          "enum": {
+            "color": "{{light.cyan}}",
+            "font_style": null,
+            "font_weight": null
+          },
+          "function": {
+            "color": "{{light.blue}}",
+            "font_style": null,
+            "font_weight": null
+          },
+          "hint": {
+            "color": "{{light.muted}}",
+            "font_style": null,
+            "font_weight": null
+          },
+          "keyword": {
+            "color": "{{light.magenta}}",
+            "font_style": null,
+            "font_weight": null
+          },
+          "label": {
+            "color": "{{light.blue}}",
+            "font_style": null,
+            "font_weight": null
+          },
+          "link_text": {
+            "color": "{{light.blue}}",
+            "font_style": null,
+            "font_weight": null
+          },
+          "link_uri": {
+            "color": "{{light.muted}}",
+            "font_style": null,
+            "font_weight": null
+          },
+          "namespace": {
+            "color": "{{light.fg}}",
+            "font_style": null,
+            "font_weight": null
+          },
+          "number": {
+            "color": "{{light.red}}",
+            "font_style": null,
+            "font_weight": null
+          },
+          "operator": {
+            "color": "{{light.soft}}",
+            "font_style": null,
+            "font_weight": null
+          },
+          "predictive": {
+            "color": "{{light.muted}}",
+            "font_style": "italic",
+            "font_weight": null
+          },
+          "preproc": {
+            "color": "{{light.magenta}}",
+            "font_style": null,
+            "font_weight": null
+          },
+          "primary": {
+            "color": "{{light.fg}}",
+            "font_style": null,
+            "font_weight": null
+          },
+          "property": {
+            "color": "{{light.accent}}",
+            "font_style": null,
+            "font_weight": null
+          },
+          "punctuation": {
+            "color": "{{light.soft}}",
+            "font_style": null,
+            "font_weight": null
+          },
+          "punctuation.bracket": {
+            "color": "{{light.soft}}",
+            "font_style": null,
+            "font_weight": null
+          },
+          "punctuation.delimiter": {
+            "color": "{{light.soft}}",
+            "font_style": null,
+            "font_weight": null
+          },
+          "punctuation.list_marker": {
+            "color": "{{light.accent}}",
+            "font_style": null,
+            "font_weight": null
+          },
+          "punctuation.markup": {
+            "color": "{{light.accent}}",
+            "font_style": null,
+            "font_weight": null
+          },
+          "punctuation.special": {
+            "color": "{{light.accent}}",
+            "font_style": null,
+            "font_weight": null
+          },
+          "selector": {
+            "color": "{{light.accent}}",
+            "font_style": null,
+            "font_weight": null
+          },
+          "selector.pseudo": {
+            "color": "{{light.magenta}}",
+            "font_style": null,
+            "font_weight": null
+          },
+          "string": {
+            "color": "{{light.green}}",
+            "font_style": null,
+            "font_weight": null
+          },
+          "string.escape": {
+            "color": "{{light.red}}",
+            "font_style": null,
+            "font_weight": null
+          },
+          "string.regex": {
+            "color": "{{light.red}}",
+            "font_style": null,
+            "font_weight": null
+          },
+          "string.special": {
+            "color": "{{light.red}}",
+            "font_style": null,
+            "font_weight": null
+          },
+          "string.special.symbol": {
+            "color": "{{light.red}}",
+            "font_style": null,
+            "font_weight": null
+          },
+          "tag": {
+            "color": "{{light.accent}}",
+            "font_style": null,
+            "font_weight": null
+          },
+          "text.literal": {
+            "color": "{{light.green}}",
+            "font_style": null,
+            "font_weight": null
+          },
+          "title": {
+            "color": "{{light.accent}}",
+            "font_style": null,
+            "font_weight": 700
+          },
+          "type": {
+            "color": "{{light.cyan}}",
+            "font_style": null,
+            "font_weight": null
+          },
+          "variable": {
+            "color": "{{light.fg}}",
+            "font_style": null,
+            "font_weight": null
+          },
+          "variable.parameter": {
+            "color": "{{light.fg}}",
+            "font_style": null,
+            "font_weight": null
+          },
+          "variable.special": {
+            "color": "{{light.magenta}}",
+            "font_style": null,
+            "font_weight": null
+          },
+          "variant": {
+            "color": "{{light.blue}}",
+            "font_style": null,
+            "font_weight": null
+          },
+          "diff.plus": {
+            "color": "{{light.green}}",
+            "font_style": null,
+            "font_weight": null
+          },
+          "diff.minus": {
+            "color": "{{light.red}}",
+            "font_style": null,
+            "font_weight": null
+          }
+        },
+        "players": [
+          {
+            "cursor": "{{light.accent}}",
+            "background": "{{light.accent}}",
+            "selection": "{{light.gold}}55"
+          },
+          {
+            "cursor": "{{light.blue}}",
+            "background": "{{light.blue}}",
+            "selection": "{{light.blue}}3d"
+          },
+          {
+            "cursor": "{{light.magenta}}",
+            "background": "{{light.magenta}}",
+            "selection": "{{light.magenta}}3d"
+          },
+          {
+            "cursor": "{{light.green}}",
+            "background": "{{light.green}}",
+            "selection": "{{light.green}}3d"
+          },
+          {
+            "cursor": "{{light.red}}",
+            "background": "{{light.red}}",
+            "selection": "{{light.red}}3d"
+          },
+          {
+            "cursor": "{{light.cyan}}",
+            "background": "{{light.cyan}}",
+            "selection": "{{light.cyan}}3d"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Biff Dark",
+      "appearance": "dark",
+      "style": {
+        "border": "{{dark.line}}",
+        "border.variant": "{{dark.line}}",
+        "border.focused": "{{dark.accent}}",
+        "border.selected": "{{dark.accent}}",
+        "border.transparent": "#00000000",
+        "border.disabled": "{{dark.line}}",
+        "elevated_surface.background": "{{dark.bg}}",
+        "surface.background": "{{dark.panel}}",
+        "background": "{{dark.panel}}",
+        "element.background": "{{dark.panel}}",
+        "element.hover": "{{dark.select}}",
+        "element.active": "{{dark.highlight}}",
+        "element.selected": "{{dark.select}}",
+        "element.disabled": "{{dark.panel}}",
+        "drop_target.background": "{{dark.gold}}40",
+        "ghost_element.background": "#00000000",
+        "ghost_element.hover": "{{dark.select}}",
+        "ghost_element.active": "{{dark.highlight}}",
+        "ghost_element.selected": "{{dark.select}}",
+        "ghost_element.disabled": "#00000000",
+        "text": "{{dark.fg}}",
+        "text.muted": "{{dark.soft}}",
+        "text.placeholder": "{{dark.muted}}",
+        "text.disabled": "{{dark.muted}}",
+        "text.accent": "{{dark.accent}}",
+        "icon": "{{dark.fg}}",
+        "icon.muted": "{{dark.soft}}",
+        "icon.disabled": "{{dark.muted}}",
+        "icon.placeholder": "{{dark.muted}}",
+        "icon.accent": "{{dark.accent}}",
+        "status_bar.background": "{{dark.panel}}",
+        "title_bar.background": "{{dark.panel}}",
+        "title_bar.inactive_background": "{{dark.panel}}",
+        "toolbar.background": "{{dark.bg}}",
+        "tab_bar.background": "{{dark.panel}}",
+        "tab.inactive_background": "{{dark.panel}}",
+        "tab.active_background": "{{dark.bg}}",
+        "search.match_background": "{{dark.highlight}}",
+        "search.active_match_background": "{{dark.gold}}80",
+        "panel.background": "{{dark.panel}}",
+        "panel.focused_border": null,
+        "pane.focused_border": null,
+        "scrollbar.thumb.background": "{{dark.line}}",
+        "scrollbar.thumb.hover_background": "{{dark.muted}}",
+        "scrollbar.thumb.border": "{{dark.line}}",
+        "scrollbar.track.background": "#00000000",
+        "scrollbar.track.border": "{{dark.bg}}",
+        "editor.foreground": "{{dark.fg}}",
+        "editor.background": "{{dark.bg}}",
+        "editor.gutter.background": "{{dark.bg}}",
+        "editor.subheader.background": "{{dark.panel}}",
+        "editor.active_line.background": "{{dark.panel}}",
+        "editor.highlighted_line.background": "{{dark.select}}",
+        "editor.line_number": "{{dark.muted}}",
+        "editor.active_line_number": "{{dark.accent}}",
+        "editor.hover_line_number": "{{dark.fg}}",
+        "editor.invisible": "{{dark.line}}",
+        "editor.wrap_guide": "{{dark.line}}",
+        "editor.active_wrap_guide": "{{dark.line}}",
+        "editor.document_highlight.read_background": "{{dark.select}}",
+        "editor.document_highlight.write_background": "{{dark.highlight}}",
+        "terminal.background": "{{dark.bg}}",
+        "terminal.foreground": "{{dark.fg}}",
+        "terminal.bright_foreground": "{{dark.fg}}",
+        "terminal.dim_foreground": "{{dark.muted}}",
+        "terminal.ansi.black": "{{dark.select}}",
+        "terminal.ansi.bright_black": "{{dark.muted}}",
+        "terminal.ansi.dim_black": "{{dark.select}}",
+        "terminal.ansi.red": "{{dark.red}}",
+        "terminal.ansi.bright_red": "{{dark.red}}",
+        "terminal.ansi.dim_red": "{{dark.red}}",
+        "terminal.ansi.green": "{{dark.green}}",
+        "terminal.ansi.bright_green": "{{dark.green}}",
+        "terminal.ansi.dim_green": "{{dark.green}}",
+        "terminal.ansi.yellow": "{{dark.yellow}}",
+        "terminal.ansi.bright_yellow": "{{dark.yellow}}",
+        "terminal.ansi.dim_yellow": "{{dark.yellow}}",
+        "terminal.ansi.blue": "{{dark.blue}}",
+        "terminal.ansi.bright_blue": "{{dark.blue}}",
+        "terminal.ansi.dim_blue": "{{dark.blue}}",
+        "terminal.ansi.magenta": "{{dark.magenta}}",
+        "terminal.ansi.bright_magenta": "{{dark.magenta}}",
+        "terminal.ansi.dim_magenta": "{{dark.magenta}}",
+        "terminal.ansi.cyan": "{{dark.cyan}}",
+        "terminal.ansi.bright_cyan": "{{dark.cyan}}",
+        "terminal.ansi.dim_cyan": "{{dark.cyan}}",
+        "terminal.ansi.white": "{{dark.soft}}",
+        "terminal.ansi.bright_white": "{{dark.fg}}",
+        "terminal.ansi.dim_white": "{{dark.muted}}",
+        "link_text.hover": "{{dark.blue}}",
+        "version_control.added": "{{dark.green}}",
+        "version_control.modified": "{{dark.yellow}}",
+        "version_control.word_added": "{{dark.green_word}}",
+        "version_control.word_deleted": "{{dark.red_word}}",
+        "version_control.deleted": "{{dark.red}}",
+        "version_control.conflict_marker.ours": "#00000000",
+        "version_control.conflict_marker.theirs": "#00000000",
+        "conflict": "{{dark.magenta}}",
+        "conflict.background": "{{dark.magenta_bg}}",
+        "conflict.border": "{{dark.line}}",
+        "created": "{{dark.green}}",
+        "created.background": "{{dark.green_bg}}",
+        "created.border": "{{dark.line}}",
+        "deleted": "{{dark.red}}",
+        "deleted.background": "{{dark.red_bg}}",
+        "deleted.border": "{{dark.line}}",
+        "error": "{{dark.red}}",
+        "error.background": "{{dark.red_bg}}",
+        "error.border": "{{dark.line}}",
+        "hidden": "{{dark.muted}}",
+        "hidden.background": "{{dark.panel}}",
+        "hidden.border": "{{dark.line}}",
+        "hint": "{{dark.muted}}",
+        "hint.background": "{{dark.panel}}",
+        "hint.border": "{{dark.line}}",
+        "ignored": "{{dark.muted}}",
+        "ignored.background": "{{dark.panel}}",
+        "ignored.border": "{{dark.line}}",
+        "info": "{{dark.blue}}",
+        "info.background": "{{dark.blue_bg}}",
+        "info.border": "{{dark.line}}",
+        "modified": "{{dark.yellow}}",
+        "modified.background": "{{dark.select}}",
+        "modified.border": "{{dark.line}}",
+        "predictive": "{{dark.muted}}",
+        "predictive.background": "{{dark.panel}}",
+        "predictive.border": "{{dark.line}}",
+        "renamed": "{{dark.blue}}",
+        "renamed.background": "{{dark.blue_bg}}",
+        "renamed.border": "{{dark.line}}",
+        "success": "{{dark.green}}",
+        "success.background": "{{dark.green_bg}}",
+        "success.border": "{{dark.line}}",
+        "unreachable": "{{dark.muted}}",
+        "unreachable.background": "{{dark.panel}}",
+        "unreachable.border": "{{dark.line}}",
+        "warning": "{{dark.yellow}}",
+        "warning.background": "{{dark.select}}",
+        "warning.border": "{{dark.line}}",
+        "syntax": {
+          "attribute": {
+            "color": "{{dark.cyan}}",
+            "font_style": null,
+            "font_weight": null
+          },
+          "boolean": {
+            "color": "{{dark.red}}",
+            "font_style": null,
+            "font_weight": null
+          },
+          "comment": {
+            "color": "{{dark.muted}}",
+            "font_style": "italic",
+            "font_weight": null
+          },
+          "comment.doc": {
+            "color": "{{dark.muted}}",
+            "font_style": "italic",
+            "font_weight": null
+          },
+          "constant": {
+            "color": "{{dark.red}}",
+            "font_style": null,
+            "font_weight": null
+          },
+          "constructor": {
+            "color": "{{dark.blue}}",
+            "font_style": null,
+            "font_weight": null
+          },
+          "embedded": {
+            "color": "{{dark.fg}}",
+            "font_style": null,
+            "font_weight": null
+          },
+          "emphasis": {
+            "color": "{{dark.fg}}",
+            "font_style": "italic",
+            "font_weight": null
+          },
+          "emphasis.strong": {
+            "color": "{{dark.fg}}",
+            "font_style": null,
+            "font_weight": 700
+          },
+          "enum": {
+            "color": "{{dark.cyan}}",
+            "font_style": null,
+            "font_weight": null
+          },
+          "function": {
+            "color": "{{dark.blue}}",
+            "font_style": null,
+            "font_weight": null
+          },
+          "hint": {
+            "color": "{{dark.muted}}",
+            "font_style": null,
+            "font_weight": null
+          },
+          "keyword": {
+            "color": "{{dark.magenta}}",
+            "font_style": null,
+            "font_weight": null
+          },
+          "label": {
+            "color": "{{dark.blue}}",
+            "font_style": null,
+            "font_weight": null
+          },
+          "link_text": {
+            "color": "{{dark.blue}}",
+            "font_style": null,
+            "font_weight": null
+          },
+          "link_uri": {
+            "color": "{{dark.muted}}",
+            "font_style": null,
+            "font_weight": null
+          },
+          "namespace": {
+            "color": "{{dark.fg}}",
+            "font_style": null,
+            "font_weight": null
+          },
+          "number": {
+            "color": "{{dark.red}}",
+            "font_style": null,
+            "font_weight": null
+          },
+          "operator": {
+            "color": "{{dark.soft}}",
+            "font_style": null,
+            "font_weight": null
+          },
+          "predictive": {
+            "color": "{{dark.muted}}",
+            "font_style": "italic",
+            "font_weight": null
+          },
+          "preproc": {
+            "color": "{{dark.magenta}}",
+            "font_style": null,
+            "font_weight": null
+          },
+          "primary": {
+            "color": "{{dark.fg}}",
+            "font_style": null,
+            "font_weight": null
+          },
+          "property": {
+            "color": "{{dark.accent}}",
+            "font_style": null,
+            "font_weight": null
+          },
+          "punctuation": {
+            "color": "{{dark.soft}}",
+            "font_style": null,
+            "font_weight": null
+          },
+          "punctuation.bracket": {
+            "color": "{{dark.soft}}",
+            "font_style": null,
+            "font_weight": null
+          },
+          "punctuation.delimiter": {
+            "color": "{{dark.soft}}",
+            "font_style": null,
+            "font_weight": null
+          },
+          "punctuation.list_marker": {
+            "color": "{{dark.accent}}",
+            "font_style": null,
+            "font_weight": null
+          },
+          "punctuation.markup": {
+            "color": "{{dark.accent}}",
+            "font_style": null,
+            "font_weight": null
+          },
+          "punctuation.special": {
+            "color": "{{dark.accent}}",
+            "font_style": null,
+            "font_weight": null
+          },
+          "selector": {
+            "color": "{{dark.accent}}",
+            "font_style": null,
+            "font_weight": null
+          },
+          "selector.pseudo": {
+            "color": "{{dark.magenta}}",
+            "font_style": null,
+            "font_weight": null
+          },
+          "string": {
+            "color": "{{dark.green}}",
+            "font_style": null,
+            "font_weight": null
+          },
+          "string.escape": {
+            "color": "{{dark.red}}",
+            "font_style": null,
+            "font_weight": null
+          },
+          "string.regex": {
+            "color": "{{dark.red}}",
+            "font_style": null,
+            "font_weight": null
+          },
+          "string.special": {
+            "color": "{{dark.red}}",
+            "font_style": null,
+            "font_weight": null
+          },
+          "string.special.symbol": {
+            "color": "{{dark.red}}",
+            "font_style": null,
+            "font_weight": null
+          },
+          "tag": {
+            "color": "{{dark.accent}}",
+            "font_style": null,
+            "font_weight": null
+          },
+          "text.literal": {
+            "color": "{{dark.green}}",
+            "font_style": null,
+            "font_weight": null
+          },
+          "title": {
+            "color": "{{dark.accent}}",
+            "font_style": null,
+            "font_weight": 700
+          },
+          "type": {
+            "color": "{{dark.cyan}}",
+            "font_style": null,
+            "font_weight": null
+          },
+          "variable": {
+            "color": "{{dark.fg}}",
+            "font_style": null,
+            "font_weight": null
+          },
+          "variable.parameter": {
+            "color": "{{dark.fg}}",
+            "font_style": null,
+            "font_weight": null
+          },
+          "variable.special": {
+            "color": "{{dark.magenta}}",
+            "font_style": null,
+            "font_weight": null
+          },
+          "variant": {
+            "color": "{{dark.blue}}",
+            "font_style": null,
+            "font_weight": null
+          },
+          "diff.plus": {
+            "color": "{{dark.green}}",
+            "font_style": null,
+            "font_weight": null
+          },
+          "diff.minus": {
+            "color": "{{dark.red}}",
+            "font_style": null,
+            "font_weight": null
+          }
+        },
+        "players": [
+          {
+            "cursor": "{{dark.accent}}",
+            "background": "{{dark.accent}}",
+            "selection": "{{dark.gold}}55"
+          },
+          {
+            "cursor": "{{dark.blue}}",
+            "background": "{{dark.blue}}",
+            "selection": "{{dark.blue}}3d"
+          },
+          {
+            "cursor": "{{dark.magenta}}",
+            "background": "{{dark.magenta}}",
+            "selection": "{{dark.magenta}}3d"
+          },
+          {
+            "cursor": "{{dark.green}}",
+            "background": "{{dark.green}}",
+            "selection": "{{dark.green}}3d"
+          },
+          {
+            "cursor": "{{dark.red}}",
+            "background": "{{dark.red}}",
+            "selection": "{{dark.red}}3d"
+          },
+          {
+            "cursor": "{{dark.cyan}}",
+            "background": "{{dark.cyan}}",
+            "selection": "{{dark.cyan}}3d"
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,98 @@
+# Biff {{Mode}} for yazi: https://github.com/sharpz33/biff-theme
+# Generated from palette.json, edit templates/ instead.
+
+[app]
+overall = { bg = "{{bg}}" }
+
+[mgr]
+cwd = { fg = "{{accent}}" }
+find_keyword = { fg = "{{yellow}}", bold = true, underline = true }
+find_position = { fg = "{{magenta}}", bold = true }
+marker_copied = { fg = "{{green}}", bg = "{{green}}" }
+marker_cut = { fg = "{{red}}", bg = "{{red}}" }
+marker_marked = { fg = "{{cyan}}", bg = "{{cyan}}" }
+marker_selected = { fg = "{{gold}}", bg = "{{gold}}" }
+count_copied = { fg = "{{bg}}", bg = "{{green}}" }
+count_cut = { fg = "{{bg}}", bg = "{{red}}" }
+count_selected = { fg = "{{bg}}", bg = "{{yellow}}" }
+border_style = { fg = "{{line}}" }
+
+[tabs]
+active = { fg = "{{bg}}", bg = "{{accent}}", bold = true }
+inactive = { fg = "{{soft}}", bg = "{{select}}" }
+
+[mode]
+normal_main = { fg = "{{bg}}", bg = "{{accent}}", bold = true }
+normal_alt = { fg = "{{accent}}", bg = "{{select}}" }
+select_main = { fg = "{{bg}}", bg = "{{green}}", bold = true }
+select_alt = { fg = "{{green}}", bg = "{{select}}" }
+unset_main = { fg = "{{bg}}", bg = "{{red}}", bold = true }
+unset_alt = { fg = "{{red}}", bg = "{{select}}" }
+
+[indicator]
+parent = { bg = "{{select}}" }
+current = { bg = "{{select}}", bold = true }
+preview = { bg = "{{select}}" }
+
+[status]
+perm_sep = { fg = "{{muted}}" }
+perm_type = { fg = "{{green}}" }
+perm_read = { fg = "{{yellow}}" }
+perm_write = { fg = "{{red}}" }
+perm_exec = { fg = "{{cyan}}" }
+progress_label = { fg = "{{fg}}", bold = true }
+progress_normal = { fg = "{{green}}", bg = "{{line}}" }
+progress_error = { fg = "{{red}}", bg = "{{line}}" }
+
+[which]
+mask = { bg = "{{panel}}" }
+cand = { fg = "{{accent}}" }
+rest = { fg = "{{muted}}" }
+desc = { fg = "{{fg}}" }
+separator_style = { fg = "{{muted}}" }
+
+[confirm]
+border = { fg = "{{accent}}" }
+title = { fg = "{{accent}}" }
+
+[spot]
+border = { fg = "{{accent}}" }
+title = { fg = "{{accent}}" }
+tbl_col = { fg = "{{blue}}" }
+tbl_cell = { fg = "{{fg}}", bg = "{{select}}" }
+
+[notify]
+title_info = { fg = "{{green}}" }
+title_warn = { fg = "{{yellow}}" }
+title_error = { fg = "{{red}}" }
+
+[pick]
+border = { fg = "{{accent}}" }
+active = { fg = "{{accent}}", bold = true }
+
+[input]
+border = { fg = "{{accent}}" }
+selected = { fg = "{{fg}}", bg = "{{highlight}}" }
+
+[cmp]
+border = { fg = "{{accent}}" }
+active = { fg = "{{fg}}", bg = "{{select}}" }
+
+[tasks]
+border = { fg = "{{accent}}" }
+hovered = { fg = "{{accent}}", bold = true }
+
+[help]
+on = { fg = "{{accent}}" }
+run = { fg = "{{magenta}}" }
+hovered = { bg = "{{select}}", bold = true }
+
+[filetype]
+rules = [
+  { mime = "image/*", fg = "{{magenta}}" },
+  { mime = "{audio,video}/*", fg = "{{cyan}}" },
+  { mime = "application/{zip,rar,7z*,tar,gzip,xz,zstd,bzip*,lzma,compress,archive,cpio,arj,xar,ms-cab*}", fg = "{{red}}" },
+  { mime = "application/{pdf,doc,rtf}", fg = "{{green}}" },
+  { url = "*/", fg = "{{accent}}" },
+  { url = "*", fg = "{{fg}}" },
+]

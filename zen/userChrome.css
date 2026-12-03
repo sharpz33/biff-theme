@@ -1,0 +1,37 @@
+/* Biff for Zen Browser, light and dark: https://github.com/sharpz33/biff-theme
+   Generated from palette.json, edit templates/ instead.
+   Private windows keep their own colours. */
+:root:not([zen-private-window="true"]) {
+  --zen-primary-color: light-dark(#9a5a1f, #f2b84b) !important;
+  --zen-main-browser-background: light-dark(#f8f1e4, #2a2421) !important;
+  --zen-main-browser-background-toolbar: light-dark(#f8f1e4, #2a2421) !important;
+  --zen-themed-toolbar-bg-transparent: light-dark(#f8f1e4, #2a2421) !important;
+  --zen-branding-bg: light-dark(#fffdf9, #1b1716) !important;
+  --zen-branding-bg-reverse: light-dark(#2a1a1e, #efe6da) !important;
+  --zen-colors-primary: light-dark(#fbefd2, #33291c) !important;
+  --zen-colors-secondary: light-dark(#fbefd2, #33291c) !important;
+  --zen-colors-tertiary: light-dark(#fffdf9, #1b1716) !important;
+  --zen-colors-border: light-dark(#e2d3b8, #4a3d30) !important;
+  --zen-colors-input-bg: light-dark(#fffdf9, #1b1716) !important;
+  --zen-colors-primary-foreground: light-dark(#2a1a1e, #efe6da) !important;
+  --zen-dialog-background: light-dark(#fffdf9, #1b1716) !important;
+  --zen-urlbar-background: light-dark(#fffdf9, #1b1716) !important;
+  --toolbox-textcolor: light-dark(#2a1a1e, #efe6da) !important;
+  --toolbar-text-color: light-dark(#2a1a1e, #efe6da) !important;
+  --toolbar-field-background-color: light-dark(#fbefd2, #33291c) !important;
+  --toolbar-field-focus-background-color: light-dark(#fffdf9, #1b1716) !important;
+  --arrowpanel-background: light-dark(#fffdf9, #1b1716) !important;
+  --arrowpanel-color: light-dark(#2a1a1e, #efe6da) !important;
+  --arrowpanel-border-color: light-dark(#e2d3b8, #4a3d30) !important;
+  --tab-selected-bgcolor: light-dark(#fbefd2, #33291c) !important;
+  --tab-background-color-selected: light-dark(#fbefd2, #33291c) !important;
+  --tab-selected-textcolor: light-dark(#2a1a1e, #efe6da) !important;
+  --tab-background-color-hover: light-dark(#fbefd2, #33291c) !important;
+  --toolbarbutton-background-color-hover: light-dark(#fbefd2, #33291c) !important;
+  --zen-toolbar-element-bg: light-dark(#fbefd2, #33291c) !important;
+  --urlbarView-highlight-background: light-dark(#fbefd2, #33291c) !important;
+  --urlbarView-highlight-color: light-dark(#2a1a1e, #efe6da) !important;
+  --focus-outline-color: light-dark(#9a5a1f, #f2b84b) !important;
+}
+
+.tabbrowser-tab[selected] .tab-background { background: light-dark(#fbefd2, #33291c) !important; }

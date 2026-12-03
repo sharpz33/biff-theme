@@ -1,0 +1,98 @@
+# Biff Light for yazi: https://github.com/sharpz33/biff-theme
+# Generated from palette.json, edit templates/ instead.
+
+[app]
+overall = { bg = "#fffdf9" }
+
+[mgr]
+cwd = { fg = "#9a5a1f" }
+find_keyword = { fg = "#8f5c0a", bold = true, underline = true }
+find_position = { fg = "#8c3d68", bold = true }
+marker_copied = { fg = "#5b7212", bg = "#5b7212" }
+marker_cut = { fg = "#b3362b", bg = "#b3362b" }
+marker_marked = { fg = "#23696b", bg = "#23696b" }
+marker_selected = { fg = "#f2b84b", bg = "#f2b84b" }
+count_copied = { fg = "#fffdf9", bg = "#5b7212" }
+count_cut = { fg = "#fffdf9", bg = "#b3362b" }
+count_selected = { fg = "#fffdf9", bg = "#8f5c0a" }
+border_style = { fg = "#e2d3b8" }
+
+[tabs]
+active = { fg = "#fffdf9", bg = "#9a5a1f", bold = true }
+inactive = { fg = "#524240", bg = "#fbefd2" }
+
+[mode]
+normal_main = { fg = "#fffdf9", bg = "#9a5a1f", bold = true }
+normal_alt = { fg = "#9a5a1f", bg = "#fbefd2" }
+select_main = { fg = "#fffdf9", bg = "#5b7212", bold = true }
+select_alt = { fg = "#5b7212", bg = "#fbefd2" }
+unset_main = { fg = "#fffdf9", bg = "#b3362b", bold = true }
+unset_alt = { fg = "#b3362b", bg = "#fbefd2" }
+
+[indicator]
+parent = { bg = "#fbefd2" }
+current = { bg = "#fbefd2", bold = true }
+preview = { bg = "#fbefd2" }
+
+[status]
+perm_sep = { fg = "#7a6a62" }
+perm_type = { fg = "#5b7212" }
+perm_read = { fg = "#8f5c0a" }
+perm_write = { fg = "#b3362b" }
+perm_exec = { fg = "#23696b" }
+progress_label = { fg = "#2a1a1e", bold = true }
+progress_normal = { fg = "#5b7212", bg = "#e2d3b8" }
+progress_error = { fg = "#b3362b", bg = "#e2d3b8" }
+
+[which]
+mask = { bg = "#f8f1e4" }
+cand = { fg = "#9a5a1f" }
+rest = { fg = "#7a6a62" }
+desc = { fg = "#2a1a1e" }
+separator_style = { fg = "#7a6a62" }
+
+[confirm]
+border = { fg = "#9a5a1f" }
+title = { fg = "#9a5a1f" }
+
+[spot]
+border = { fg = "#9a5a1f" }
+title = { fg = "#9a5a1f" }
+tbl_col = { fg = "#35588f" }
+tbl_cell = { fg = "#2a1a1e", bg = "#fbefd2" }
+
+[notify]
+title_info = { fg = "#5b7212" }
+title_warn = { fg = "#8f5c0a" }
+title_error = { fg = "#b3362b" }
+
+[pick]
+border = { fg = "#9a5a1f" }
+active = { fg = "#9a5a1f", bold = true }
+
+[input]
+border = { fg = "#9a5a1f" }
+selected = { fg = "#2a1a1e", bg = "#f9deab" }
+
+[cmp]
+border = { fg = "#9a5a1f" }
+active = { fg = "#2a1a1e", bg = "#fbefd2" }
+
+[tasks]
+border = { fg = "#9a5a1f" }
+hovered = { fg = "#9a5a1f", bold = true }
+
+[help]
+on = { fg = "#9a5a1f" }
+run = { fg = "#8c3d68" }
+hovered = { bg = "#fbefd2", bold = true }
+
+[filetype]
+rules = [
+  { mime = "image/*", fg = "#8c3d68" },
+  { mime = "{audio,video}/*", fg = "#23696b" },
+  { mime = "application/{zip,rar,7z*,tar,gzip,xz,zstd,bzip*,lzma,compress,archive,cpio,arj,xar,ms-cab*}", fg = "#b3362b" },
+  { mime = "application/{pdf,doc,rtf}", fg = "#5b7212" },
+  { url = "*/", fg = "#9a5a1f" },
+  { url = "*", fg = "#2a1a1e" },
+]
