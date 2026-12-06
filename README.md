@@ -73,6 +73,8 @@ Copy `claude-code/*.json` to `~/.claude/themes/`, restart Claude Code once if th
 
 Inline code stays in Claude Code's own blue: custom themes cannot change it yet ([issue 73837](https://github.com/anthropics/claude-code/issues/73837)).
 
+Cursor gone in a multiplexer such as Herdr after a light/dark switch? Claude Code draws its cursor as an inverted cell, and Herdr fills that cell with the terminal colours it read when it attached. Let the terminal draw the cursor instead, in the theme's cursor colour: add `"env": { "CLAUDE_CODE_NATIVE_CURSOR": "1" }` to `~/.claude/settings.json`.
+
 ### Textual
 
 Copy `textual/biff.py` next to your app. The docstring shows the five lines that register both variants and map Rich colour names such as `"bold yellow"` to Biff.
