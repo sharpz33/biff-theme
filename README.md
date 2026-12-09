@@ -28,6 +28,7 @@ Its colours come from a golden retriever.</p>
 | [Herdr](#herdr) | `herdr/` |
 | [Pi](#pi) | `pi/` |
 | [Claude Code](#claude-code) | `claude-code/` |
+| [Antigravity CLI](#antigravity-cli) | none, follows the terminal |
 | [Textual](#textual) | `textual/` |
 | [Kitty](#kitty) | `kitty/` |
 | [Neovim](#neovim) | `neovim/` |
@@ -74,6 +75,16 @@ Copy `claude-code/*.json` to `~/.claude/themes/`, restart Claude Code once if th
 Inline code stays in Claude Code's own blue: custom themes cannot change it yet ([issue 73837](https://github.com/anthropics/claude-code/issues/73837)).
 
 Cursor gone in a multiplexer such as Herdr after a light/dark switch? Claude Code draws its cursor as an inverted cell, and Herdr fills that cell with the terminal colours it read when it attached. Let the terminal draw the cursor instead, in the theme's cursor colour: add `"env": { "CLAUDE_CODE_NATIVE_CURSOR": "1" }` to `~/.claude/settings.json`.
+
+### Antigravity CLI
+
+Antigravity CLI (1.5.25) has no custom themes, only built-in schemes. Its `terminal` scheme, the default, draws with the 16 terminal colours, so with Biff in your terminal it is Biff, light and dark. Pin it in `~/.gemini/antigravity-cli/settings.json`:
+
+```json
+{ "colorScheme": "terminal", "verbosity": "low", "showTips": false }
+```
+
+`verbosity` and `showTips` are not colours, but they calm the screen: tool calls fold into one line and the tips go away.
 
 ### Textual
 
